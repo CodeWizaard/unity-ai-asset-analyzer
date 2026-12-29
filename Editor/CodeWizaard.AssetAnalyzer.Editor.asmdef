@@ -1,0 +1,6 @@
+{
+  "name": "CodeWizaard.AssetAnalyzer.Editor",
+  "rootNamespace": "CodeWizaard.AssetAnalyzer",
+  "includePlatforms": ["Editor"],
+  "autoReferenced": false
+}
