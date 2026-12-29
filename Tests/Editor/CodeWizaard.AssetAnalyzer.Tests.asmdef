@@ -1,0 +1,7 @@
+{
+  "name": "CodeWizaard.AssetAnalyzer.Tests",
+  "references": ["CodeWizaard.AssetAnalyzer.Editor"],
+  "includePlatforms": ["Editor"],
+  "optionalUnityReferences": ["TestAssemblies"],
+  "autoReferenced": false
+}
