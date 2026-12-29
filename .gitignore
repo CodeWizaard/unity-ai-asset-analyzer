@@ -1,0 +1,17 @@
+*.csproj
+*.sln
+*.user
+.DS_Store
+.vs/
+.idea/
+Library/
+UserSettings/
+Temp/
+Logs/
+*.log
+*.tgz
+*.zip
+*.png
+*.jpg
+*.gguf
+.env*
